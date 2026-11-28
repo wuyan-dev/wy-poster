@@ -19,3 +19,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Brand Assets Exception (品牌资产例外条款)
+
+The MIT License above applies only to the source code of this project.
+It does NOT apply to the project's brand assets, including but not limited to:
+the logo "精修之眼" (Eye of Refinement), wordmarks, icons, favicon, brand names,
+and any related visual materials stored in the `brand/` and `public/brand/`
+directories.
+
+All brand assets are the exclusive property of 梧焰 (Wuyan) and are NOT licensed
+under the MIT License. No right or permission is granted to use, reproduce,
+modify, distribute, sublicense, or commercially exploit these assets — including
+as part of another product's name, logo, or visual identity — without prior
+written permission from the copyright holder.
+
+上面的 MIT 许可仅适用于本项目的源代码，不适用于本项目的品牌资产，包括但不限于：
+Logo「精修之眼」、字标、图标、favicon、品牌名称，以及存放于 `brand/` 和
+`public/brand/` 目录中的相关视觉材料。
+
+所有品牌资产版权归梧焰独家所有，不在 MIT 授权范围内。未经版权持有人事先书面许可，
+不得以任何方式使用、复制、修改、分发或商业性利用上述资产，包括但不限于将其用作
+其他产品的名称、Logo 或视觉标识。

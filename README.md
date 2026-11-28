@@ -122,6 +122,8 @@ wy-poster/
 
 ## 许可
 
-[MIT](./LICENSE) © 梧焰
+源代码按 [MIT](./LICENSE) 开源，© 梧焰。
+
+**品牌资产例外**：上条的 MIT 许可**不适用于本项目的品牌资产**——包括 Logo「精修之眼」、字标、图标、favicon、品牌名称，以及 `brand/` 与 `public/brand/` 目录下的视觉材料。这些资产版权归梧焰所有，未经书面许可，不得使用、复制、修改或用于商业用途、他人产品标识。详见 [LICENSE](./LICENSE) 中的品牌资产例外条款。
 
 第三方组件：Fabric.js 5.1（MIT）、Vue 3（MIT）、Vite（MIT）、Express（MIT）。
