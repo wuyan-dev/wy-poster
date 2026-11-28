@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.npm-cache/
+__iodraw_inspect/
+__extract.py
+__legacy-style-original.css
+*.log

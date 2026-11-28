@@ -1,0 +1,16 @@
+{
+  "app": "poster-studio",
+  "version": 2,
+  "name": "未命名海报",
+  "canvas": { "width": 1080, "height": 608 },
+  "fabric": {
+    "version": "5.3.0",
+    "background": "#FFFFFF",
+    "objects": [
+      { "type": "rect", "name": "背景", "left": 0, "top": 0, "width": 1080, "height": 608, "fill": "#F5F7FA", "selectable": false },
+      { "type": "rect", "name": "顶部强调条", "left": 0, "top": 0, "width": 1080, "height": 8, "fill": "#2F6BDF", "selectable": false },
+      { "type": "textbox", "name": "主标题", "left": 80, "top": 240, "width": 920, "text": "在这里写主标题", "fontSize": 64, "fontFamily": "Microsoft YaHei", "fontWeight": "bold", "fill": "#1F2329", "splitByGrapheme": true, "textAlign": "center" },
+      { "type": "textbox", "name": "副标题", "left": 80, "top": 330, "width": 920, "text": "在这里写一句话说明", "fontSize": 26, "fontFamily": "Microsoft YaHei", "fontWeight": "normal", "fill": "#646A73", "splitByGrapheme": true, "textAlign": "center" }
+    ]
+  }
+}
